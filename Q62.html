@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>User Login</h2>
+
+    <input type="email" id="email" placeholder="Enter Email">
+    <input type="password" id="password" placeholder="Enter Password">
+
+    <button onclick="login()">Login</button>
+
+    <script>
+        function login() {
+            let user = JSON.parse(localStorage.getItem("user"));
+
+            let email = document.getElementById("email").value;
+            let password = document.getElementById("password").value;
+
+            if (user === null) {
+                console.log("Please Register First");
+            }
+            else if (email === user.email && password === user.password) {
+                console.log("Login Successful");
+            }
+            else {
+                console.log("Invalid Email or Password");
+            }
+        }
+    </script>
+
+</body>
+</html>

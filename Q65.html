@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>User Profile</h2>
+
+    <input type="text" id="name" placeholder="Enter Name">
+
+    <input type="email" id="email" placeholder="Enter Email">
+
+    <button onclick="addProfile()">Add Profile</button>
+
+    <button onclick="viewProfile()">View Profile</button>
+
+    <button onclick="editProfile()">Edit Profile</button>
+
+    <button onclick="deleteProfile()">Delete Profile</button>
+
+    <p id="result"></p>
+
+    <script>
+        function addProfile() {
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+
+            if (name === "" || email === "") {
+                alert("Enter all details");
+                return;
+            }
+
+            let profile = {
+                name: name,
+                email: email
+            };
+
+            localStorage.setItem("profile", JSON.stringify(profile));
+
+            alert("Profile Added");
+        }
+
+        function viewProfile() {
+            let profile = JSON.parse(localStorage.getItem("profile"));
+
+            if (profile === null) {
+                document.getElementById("result").innerHTML = "Profile Not Found";
+            }
+            else {
+                document.getElementById("result").innerHTML =
+                    "Name: " + profile.name + "<br>Email: " + profile.email;
+            }
+        }
+
+        function editProfile() {
+            let profile = JSON.parse(localStorage.getItem("profile"));
+
+            if (profile === null) {
+                alert("Profile Not Found");
+                return;
+            }
+
+            profile.name = document.getElementById("name").value;
+            profile.email = document.getElementById("email").value;
+
+            localStorage.setItem("profile", JSON.stringify(profile));
+
+            alert("Profile Updated");
+        }
+
+        function deleteProfile() {
+            localStorage.removeItem("profile");
+
+            document.getElementById("result").innerHTML = "";
+
+            alert("Profile Deleted");
+        }
+    </script>
+
+</body>
+</html>

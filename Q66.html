@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Theme Management</title>
+</head>
+<body>
+
+    <h2>Theme Management System</h2>
+
+    <button onclick="changeTheme()">Change Theme</button>
+
+    <script>
+        let theme = localStorage.getItem("theme") || "light";
+
+        function applyTheme() {
+            if (theme === "dark") {
+                document.body.style.backgroundColor = "black";
+                document.body.style.color = "white";
+            }
+            else {
+                document.body.style.backgroundColor = "white";
+                document.body.style.color = "black";
+            }
+        }
+
+        function changeTheme() {
+            if (theme === "light") {
+                theme = "dark";
+            }
+            else {
+                theme = "light";
+            }
+
+            localStorage.setItem("theme", theme);
+
+            applyTheme();
+        }
+
+        applyTheme();
+    </script>
+
+</body>
+</html>
