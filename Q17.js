@@ -1,4 +1,4 @@
-let number = 17;
+let number = 20;
 let prime = true;
 
 if (number <= 1) {

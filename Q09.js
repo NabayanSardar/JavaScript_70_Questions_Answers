@@ -1,4 +1,4 @@
-let day = 6;
+let day = 2;
 
 switch (day) {
     case 1:

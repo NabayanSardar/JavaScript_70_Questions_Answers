@@ -1,4 +1,4 @@
-let marks = 85;
+let marks = 90;
 
 if (marks < 0 || marks > 100) {
     console.log("Invalid Marks");
