@@ -1,4 +1,4 @@
-let units = 250;
+let units = 350;
 let bill = 0;
 
 if (units < 0) {
