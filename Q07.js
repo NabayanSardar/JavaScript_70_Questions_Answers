@@ -1,4 +1,4 @@
-let signal = "red";
+let signal = "yellow";
 
 switch (signal) {
     case "red":
