@@ -3,7 +3,7 @@ let students = [
     { name: "Amit", attendance: "Absent" },
     { name: "Priya", attendance: "Present" },
     { name: "Riya", attendance: "Absent" },
-    { name: "Nabayan", attendance: "Absent" }
+    { name: "Nabayan", attendance: "Present" }
 ];
 
 let present = 0;
