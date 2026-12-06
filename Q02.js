@@ -1,4 +1,4 @@
-let basicSalary = 10000;
+let basicSalary = 20000;
 
 let hra = basicSalary * 20 / 100;
 let da = basicSalary * 10 / 100;
