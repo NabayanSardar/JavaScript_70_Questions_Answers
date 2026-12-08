@@ -1,4 +1,4 @@
-let str = "Madam";
+let str = "Nabayan";
 
 str = str.toLowerCase();
 
