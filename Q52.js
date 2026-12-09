@@ -3,7 +3,9 @@ let products = [
     { name: "Mobile", category: "Electronics" },
     { name: "Shirt", category: "Clothing" },
     { name: "Jeans", category: "Clothing" },
-    { name: "Shoes", category: "Footwear" }
+    { name: "Shoes", category: "Footwear" },
+    { name: "Sandals", category: "Footwear" },
+    { name: "Watch", category: "Accessories" },
 ];
 
 let categoryCount = {};
