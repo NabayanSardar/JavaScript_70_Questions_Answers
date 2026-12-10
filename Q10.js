@@ -1,4 +1,4 @@
-let status = "delivered";
+let status = "shipped";
 
 switch (status) {
     case "pending":

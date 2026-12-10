@@ -1,4 +1,4 @@
-let price = 6000;
+let price = 10000;
 let discount = 0;
 
 if (price > 10000) {

@@ -1,15 +1,15 @@
-let signal = "yellow";
+let signal = "Red";
 
 switch (signal) {
-    case "red":
+    case "Red":
         console.log("Stop");
         break;
 
-    case "yellow":
+    case "Yellow":
         console.log("Get Ready");
         break;
 
-    case "green":
+    case "Green":
         console.log("Go");
         break;
 

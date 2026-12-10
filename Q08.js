@@ -1,5 +1,5 @@
-let num1 = 20;
-let num2 = 10;
+let num1 = 156;
+let num2 = 89;
 let operator = "+";
 
 switch (operator) {

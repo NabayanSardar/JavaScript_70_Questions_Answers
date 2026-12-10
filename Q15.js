@@ -1,4 +1,4 @@
-let number = 12345;
+let number = 987654321;
 let reverse = 0;
 
 while (number > 0) {
