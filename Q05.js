@@ -1,4 +1,4 @@
-let balance = 22000;
+let balance = 2000;
 let amount = 2000;
 
 if (amount <= 0) {
