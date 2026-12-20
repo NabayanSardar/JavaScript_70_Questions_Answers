@@ -3,7 +3,10 @@ let products = [
     { name: "Mobile", category: "Electronics" },
     { name: "Shirt", category: "Clothing" },
     { name: "Shoes", category: "Footwear" },
-    { name: "Jeans", category: "Clothing" }
+    { name: "Jeans", category: "Clothing" },
+    { name: "Headphones", category: "Electronics" },
+    { name: "Socks", category: "Footwear" },
+    { name: "Face Cream", category: "Beauty" },
 ];
 
 let categories = [];
