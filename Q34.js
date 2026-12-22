@@ -3,7 +3,9 @@ let products = [
     { name: "Mobile", stock: 0 },
     { name: "Mouse", stock: 60 },
     { name: "Keyboard", stock: 8 },
-    { name: "Tablet", stock: 25 }
+    { name: "Tablet", stock: 25 },
+    { name: "Monitor", stock: 0 },
+    { name: "Printer", stock: 55 },
 ];
 
 let lowStock = products.filter(function(product) {
