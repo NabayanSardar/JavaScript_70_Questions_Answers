@@ -1,4 +1,4 @@
-let str = "Nabayan";
+let str = "Nabayan Sardar";
 
 let reverse = "";
 
