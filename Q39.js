@@ -1,4 +1,4 @@
-let str = "Nabayan is 1 of the child of the family";
+let str = "Nabayan is number 1 of the child of the family";
 
 let vowels = 0;
 let consonants = 0;
